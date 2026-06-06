@@ -8,7 +8,7 @@ It provides REST APIs for managing restaurant tables, including:
 - Fetching summary statistics
 - Supporting a frontend (Next.js)
 
----
+--- 
 
 # 🚀 Tech Stack
 
