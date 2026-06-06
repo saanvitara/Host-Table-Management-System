@@ -118,7 +118,7 @@ The `x_position` and `y_position` values let us place tables on the floor plan.
 
  ## Tech Stack
 
-* Frontend: Next.js, Typescript
+* Frontend: Next.js
 * Backend: Python, Flask
 * Database: MySQL
 * Styling: Tailwind CSS
