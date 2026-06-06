@@ -1,0 +1,126 @@
+
+
+ Host Table Management Tablet System
+
+This app is designed for the **host/hostess standing at the entrance**. Their job is to quickly see the restaurant layout and decide where to seat guests.
+
+
+---
+
+# 🎯 Main Goal
+
+Display a visual floor plan of all tables. When the host taps a table, they can instantly see:
+
+* Table number
+* Seating capacity
+* Table type (Standard, VIP, Patio, Bar)
+* Current status (Available, Occupied, Reserved, Cleaning)
+* Optional notes (e.g., "Window seat")
+
+---
+
+# ⭐ Core Features
+
+ 1. Interactive Floor Plan
+
+Tables are shown as clickable boxes or circles laid out like the restaurant.
+
+Each table displays:
+
+* Table number
+* Color-coded status
+
+### Status Colors
+
+* 🟢 Available
+* 🔴 Occupied
+* 🟡 Reserved
+* ⚪ Cleaning
+
+---
+
+ 2. Table Details Popup
+
+When a table is clicked, following can be viewed:
+
+* Table ID
+* Capacity
+* Type
+* Status
+* Section
+* Notes
+
+---
+
+ 3. Filters
+
+Allows the host to filter by:
+
+* Available tables only
+* Capacity (2, 4, 6+)
+* Table type (VIP, Standard, Patio)
+
+---
+
+ 4. Search
+
+Search by table number for a quick look
+
+---
+
+ 5. Update Status
+
+The host can change a table's status:
+
+* Available
+* Occupied
+* Reserved
+* Cleaning
+
+---
+
+# Data Model
+
+## Tables
+
+| Field        | Example     |
+| ------------ | ----------- |
+| id           | 1           |
+| table_number | T12         |
+| capacity     | 4           |
+| table_type   | VIP         |
+| section      | Indoor      |
+| status       | Available   |
+| x_position   | 200         |
+| y_position   | 150         |
+| notes        | Near window |
+
+The `x_position` and `y_position` values let us place tables on the floor plan.
+
+---
+
+# Available Screens
+
+## Dashboard
+
+* Full restaurant floor plan
+* Filters at top
+* Color-coded tables
+
+## Table Details Modal
+
+* Capacity
+* Type
+* Status
+* Edit button
+
+---
+
+ ## Tech Stack
+
+* Frontend: Next.js, Typescript
+* Backend: Python, Flask
+* Database: MySQL
+* Styling: Tailwind CSS
+
+---
